@@ -1,0 +1,16 @@
+<rdf:RDF
+        xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+        xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
+    <rdf:Description rdf:about="https://github.com/KireBoshkovski">
+        <vcard:Orgname>FINKI - UKIM</vcard:Orgname>
+        <vcard:ADR>Kavadarci</vcard:ADR>
+        <vcard:ORG>https://finki.ukim.mk/</vcard:ORG>
+        <vcard:NICKNAME>Kiki</vcard:NICKNAME>
+        <vcard:BDAY>12.09.2003</vcard:BDAY>
+        <vcard:Country>Macedonia</vcard:Country>
+        <vcard:TZ>Europe/Skopje</vcard:TZ>
+        <vcard:FN>Kire Boshkovski</vcard:FN>
+        <vcard:EMAIL>kire.boshkovski@students.finki.ukim.mk</vcard:EMAIL>
+        <vcard:TITLE>CSE Student</vcard:TITLE>
+    </rdf:Description>
+</rdf:RDF>
