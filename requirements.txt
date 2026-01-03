@@ -1,0 +1,10 @@
+pandas
+transformers[torch]
+sentence_transformers
+matplotlib
+networkx
+torch_geometric
+scikit-learn
+tqdm
+torch
+numpy

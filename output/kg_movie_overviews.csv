@@ -1,0 +1,1264 @@
+head,head_type,type,tail,tail_type,movieId
+Buzz Lightyear,media,enemy of,Woody,media,862
+Judy,media,sibling,Peter,media,862
+Peter,media,sibling,Judy,media,862
+bait shop,concept,subclass of,restaurant,concept,8844
+Vannah,media,sibling,Robin,media,8844
+Robin,media,sibling,Vannah,media,8844
+Nina,per,spouse,George Banks,per,15602
+Neil McCauley,per,occupation,detective,concept,15602
+playboy,concept,opposite of,duckling,concept,31357
+Tom Sawyer,media,relative,Huckleberry Finn,media,31357
+Jean Claude Van Damme,per,occupation,action superstar,concept,11862
+Janus Syndicate,media,enemy of,James Bond,org,11862
+Andrew Shepherd,per,residence,Washington,loc,949
+Dr. van Helsing,media,instance of,vampire,concept,949
+deadly epidemic,concept,location,"Nome, Alaska",loc,11860
+Richard M. Nixon,per,position held,American President,concept,11860
+Morgan Adams,media,unmarried partner,William Shaw,media,45325
+William Shaw,media,unmarried partner,Morgan Adams,media,45325
+dark mafia,concept,headquarters location,Las Vegas,loc,45325
+Rich Mr. Dashwood,per,instance of,titular opposite,concept,9091
+Ted the Bellhop,media,occupation,room service,concept,9091
+Shikaka,misc,ethnic group,Wachati,media,710
+New York transit cop,concept,field of this occupation,steal,concept,710
+Chili Palmer,media,residence,Miami,loc,9087
+female detective,concept,subclass of,psychologist,concept,9087
+Robert Rath,per,occupation,Assassin,concept,12110
+Powder,media,instance of,mysterious power,concept,12110
+Ben Sanderson,per,occupation,screenwriter,concept,21032
+film version,media,after a work by,Shakespeare,per,21032
+puberty,concept,follows,childhood,concept,10858
+Jane Austen,per,notable work,last novel,org,10858
+last novel,org,author,Jane Austen,per,10858
+surrealist,concept,subclass of,dream,concept,1408
+Shanghai crime family,concept,location,Shanghai,loc,1408
+Louanne Johnson,per,military branch,Marine,concept,524
+Army of the 12 Monkeys,org,founded by,Jeffrey Goines,per,524
+Ferdinand the duck,misc,relative,Fly,misc,78802
+Fly,misc,relative,Ferdinand the duck,misc,78802
+Dora Carrington,per,unmarried partner,Lytton Strachey,per,78802
+Lytton Strachey,per,unmarried partner,Dora Carrington,per,78802
+Susan Sarandon,per,award received,Oscar for best female actress,eve,9598
+Ellis Island,loc,country,America,loc,9598
+Amanda,media,number of participants,9,num,47018
+Alyssa,media,number of participants,9,num,47018
+pecking scale,concept,instance of,pecking scale,concept,47018
+preacher,concept,field of this occupation,crime,concept,687
+Shakespeare's Play,org,inception,1930,date,687
+Black Americans,concept,country,United States,loc,139405
+Vietnam War,eve,participant,United States,loc,139405
+United States,loc,ethnic group,Black Americans,concept,139405
+Robert Merivel,per,occupation,physician,concept,139405
+Mortal Kombat,org,genre,action,concept,33689
+Gus Van Sant,per,occupation,director,concept,33689
+Hy,per,relative,Glady Joe Cleary,per,9603
+Glady Joe Cleary,per,relative,Hy,per,9603
+Mills,media,occupation,serial killer,concept,9603
+Disney,org,industry,animated,concept,34615
+liberal,concept,political ideology,liberal,concept,34615
+Keyser Soze,media,enemy of,Verbal Kint,media,31174
+Cynthia McKay,media,performer,Cynthia Rothrock,per,31174
+Linda Ash,per,occupation,porn star,concept,11443
+Gino,per,country of citizenship,Albania,loc,11443
+Anna,media,sport,soccer,concept,35196
+Georgia,per,genre,folk singer,concept,35196
+Excalibur,misc,owned by,King Arthur,media,9312
+Claudia Larson,per,significant event,Thanksgiving,concept,9312
+poetry,concept,used by,poet,concept,577
+1952,time,point in time,1952,date,577
+Indian,media,country,India,loc,11861
+Karen McCann,per,significant person,Robert Doob,media,11861
+Glenn Holland,per,work period (start),1965,date,807
+Loc Dog,media,enemy of,Mars Wayans,media,807
+Mars Wayans,media,enemy of,Loc Dog,media,807
+Frank O'Brien,media,occupation,petty thief,concept,10530
+Bud and Doyle,org,residence,Bio-Dome,org,10530
+computer chip,concept,part of,computer,concept,9536
+1933,time,point in time,1933,date,9536
+lesbian,concept,subclass of,infidelities,concept,11525
+Craig and Smokey,org,location of formation,Los Angeles,loc,11525
+Seth Gecko,media,sibling,Richard,media,40628
+Richard,media,sibling,Seth Gecko,media,40628
+Max Kirkpatrick,media,enemy of,Kate McQuean,media,40628
+Prague,loc,headquarters location,Prague,loc,4482
+Henri Fortin,media,performer,Jean-Paul Belmondo,per,4482
+Victor Hugo,per,notable work,Les Misérables,media,4482
+Les Misérables,media,characters,Henri Fortin,media,4482
+Les Misérables,media,author,Victor Hugo,per,4482
+Lisa,media,occupation,investment banker,concept,10634
+bully,concept,subclass of,nemesis,concept,10634
+Screamer,media,part of,SIRIUS,misc,755
+Christa Päffgen,per,country of citizenship,German,loc,755
+Freddy Gale,per,killed by,John Booth,per,11859
+Annie Laird,per,convicted of,murder,concept,11859
+goldfish,concept,subclass of,hustle money,concept,28387
+Tarantino,concept,instance of,style,concept,28387
+Bas,per,child,Crooked Finger,per,48750
+Colored Town,media,instance of,film,concept,48750
+Last Summer in the Hamptons,concept,cast member,Victoria Foyt,per,20927
+William Adamson,per,occupation,biologist,concept,20927
+camaraderie,concept,facet of,sailing,concept,36929
+Hotel manager,concept,field of this occupation,hotel,concept,36929
+Albert Donnelly,per,sibling,Mike,per,9102
+Mike,per,sibling,Albert Donnelly,per,9102
+Union Station,loc,located in the administrative territorial entity,Los Angeles,loc,9102
+The Journey of August King,media,publication date,1815,date,124626
+Dr. Jekyll,media,spouse,Mr. Hyde,media,124626
+Mr. Hyde,media,spouse,Dr. Jekyll,media,124626
+Maximillian,media,residence,Brooklyn,loc,27526
+"Knight""s Ridge, Massachusetts",media,instance of,fictional town,concept,27526
+Terry Carmichael,per,occupation,park ranger,concept,9623
+Hamlet,org,set during recurring event,Christmas,concept,9623
+Vinz,loc,country,France,loc,46785
+Hubert,loc,country,France,loc,46785
+Said,loc,country,France,loc,46785
+Billy,per,spouse,Jo,per,46785
+Jo,per,spouse,Billy,per,46785
+Heidi Fleiss,per,unmarried partner,Ivan Nagy,per,45549
+Deputy Mayor,per,applies to jurisdiction,New York,loc,45549
+Mr. Henry,media,enemy of,Dignan,media,63076
+Hyde,misc,instance of,Jekyll,misc,63076
+Ray Liotta,media,occupation,medical examiner,concept,11062
+Shooter McGavin,per,sport,hockey,concept,11062
+Robert Kincaid,per,occupation,Photographer,concept,13685
+No overview found,unk,is a list of,overview,concept,13685
+Billy Bones,media,cause of death,heart attack,concept,47475
+Christy Turlington,per,occupation,models,concept,47475
+topless bar,concept,used by,ex-con,concept,2045
+William Wallace,per,spouse,Murron,per,2045
+Vietnam War,eve,location,New York City,loc,9614
+the Bronx,loc,located in the administrative territorial entity,New York,loc,9614
+murder,concept,participant,girlfriend,concept,688
+Margaret MacNeil,media,residence,Cape Breton,loc,688
+where are you?,media,narrative location,Gers,loc,11907
+Anne,per,significant event,the Holocaust,eve,11907
+The Young Poisoner's Handbook,org,author,Hugh O'Conor,per,10874
+Joe and Lucy,org,significant event,Brooklyn Bridge,loc,10874
+Ruben and Robby,media,narrative location,Santa Barbara,loc,89333
+1990 World Solar Challenge,eve,point in time,1990,date,89333
+orphanage,concept,located in the administrative territorial entity,Newfoundland,loc,96357
+Jacqueline,per,unmarried partner,Marcus,per,96357
+can of pineapple,concept,used by,Cop 223,media,197
+Sicily,loc,capital,Rome,loc,197
+Mel Colpin,media,performer,Ben Stiller,per,103
+portal,concept,part of,magical book,concept,103
+prince,concept,has cause,death,concept,33542
+Robert Ryan,per,child,Michel Negroponte,per,33542
+Pie in the Sky,media,publication date,1996,date,43566
+Mary,per,unmarried partner,Lucifer,per,43566
+big noise,concept,subclass of,big,concept,32622
+Big Apple,loc,located in the administrative territorial entity,New York City,loc,73067
+Negativland,media,record label,Island Records,media,73067
+U2,org,record label,Island Records,media,73067
+Casey Kasem,per,record label,Island Records,media,73067
+Tom Dodge,per,military branch,Bumbling Navy,org,11863
+Mark Rappaport,per,genre,bio-pic,concept,11863
+Jean Seberg,per,performer,Mary Beth Hurt,per,11863
+Centerfold of the Year,media,author,Dirk Shafer,per,55475
+1940s,time,point in time,1940,date,55475
+feudal,concept,office held by head of the organization,lord,concept,124636
+Tally Atwater,per,spouse,Warren Justice,per,124636
+drag queen,concept,part of,gay,concept,9101
+Medjugorje,loc,located in the administrative territorial entity,BA,loc,9101
+Long Island,loc,located in the administrative territorial entity,New York,loc,123360
+Marcus Burnett,concept,residence,Miami,loc,123360
+Ryan Tyler,media,country of origin,China,loc,5757
+Film adaptation of street tough,media,after a work by,Jim Carroll,per,5757
+An Awfully Big Adventure,media,publication date,1995,date,39428
+An Awfully Big Adventure,media,genre,drama film,concept,39428
+An Awfully Big Adventure,media,narrative location,Liverpool,loc,39428
+pornography,concept,facet of,pornography,concept,39428
+Apollo 13,media,crew member(s),Jim Lovell,per,124639
+Jim Lovell,per,astronaut mission,Apollo 13,media,124639
+highlands,loc,located in the administrative territorial entity,Scotland,loc,124639
+vampiric,concept,subclass of,thirst,concept,9302
+The Dark Knight of Gotham City,media,characters,Two-Face,org,9302
+The Dark Knight of Gotham City,media,characters,Riddler,media,9302
+The Dark Knight of Gotham City,media,characters,Bruce Wayne,media,9302
+The Dark Knight of Gotham City,media,characters,Robin,media,9302
+Two-Face,org,enemy of,Batman,media,9302
+Riddler,media,enemy of,Batman,media,9302
+courtroom accident,concept,participant,Harvey Dent,media,9302
+courtroom accident,concept,participant,Batman,media,9302
+Séverine Serizy,per,spouse,Pierre,per,11000
+Pierre,per,spouse,Séverine Serizy,per,11000
+Patricia Arquette,per,country of citizenship,American,loc,11000
+Lou Reed,per,notable work,Singing Telegram,media,249882
+Singing Telegram,media,cast member,Lou Reed,per,249882
+Singing Telegram,media,cast member,Madonna,per,249882
+Canadian Bacon,media,director,Michael Moore,per,249882
+Canadian Bacon,media,cast member,John Candy,per,249882
+Stinkie,media,sibling,Fatso,media,16388
+Strike,media,enemy of,Rodney Little,media,16388
+Rodney Little,media,enemy of,Strike,media,16388
+Congo,loc,continent,Africa,loc,9737
+trigger happy captain,concept,facet of,nuclear missile,concept,9737
+Keep On Truckin',media,author,Robert Crumb,per,30765
+war,concept,participant,drug runner,concept,30765
+Easy Rawlins,per,date of birth,1940,date,8068
+John McClane,media,enemy of,Zeus Carver,media,8068
+Zeus Carver,media,enemy of,John McClane,media,8068
+Jordan White,media,spouse,Amy Blue,media,8512
+Amy Blue,media,spouse,Jordan White,media,8512
+rural couple,concept,time period,19th Century,concept,8512
+Camelot,loc,owned by,King Arthur,media,1572
+killer whale,concept,has cause,oil spill,concept,1572
+computer virus,concept,subclass of,computer,concept,13552
+gay,concept,subclass of,sex,concept,13552
+Johnny,media,publication date,2021,date,259209
+Johnny,media,performer,Keanu Reeves,per,259209
+Dredd,media,from narrative universe,dystopian,concept,259209
+Tommy Collins,per,significant event,murder trial,concept,6520
+sex,concept,subclass of,substance abuse,concept,6520
+Film about filmmaking,concept,subclass of,filmmaking,concept,9073
+Harry D'Amour,per,occupation,private investigator,concept,9073
+Dreary,media,country of origin,Canadian,loc,10428
+Casey,media,unmarried partner,Matt,media,10428
+girlfriends,concept,opposite of,best friends,concept,17447
+best friends,concept,opposite of,girlfriends,concept,17447
+Mighty Morphin Power Ranger,media,subclass of,Power Rangers,eve,17447
+untapped strength,concept,subclass of,strength,concept,9886
+Andy,per,sibling,Kate,per,9886
+Kate,per,sibling,Andy,per,9886
+Dr. Van Helsing,media,relative,hapless nephew,media,9482
+Angela Bennett,per,residence,Mexico,loc,9482
+commitment-phobe,concept,subclass of,commitment,concept,19326
+clerk,concept,subclass of,job,concept,19326
+Gabriel,misc,instance of,angel,concept,9344
+Christmas eve,concept,commemorates,Christmas,concept,9344
+Environmental Illness,concept,has cause,allergist,concept,9071
+Hester Prynne,media,narrative location,Boston,loc,9071
+A documentary about the culture of hip-hop,media,genre,documentary,concept,8973
+clawing,concept,part of,dancer,concept,8973
+Paul Benjamin,per,significant person,Auggie Wren,media,15730
+Eddie,media,performer,Dennis Quaid,per,15730
+Search for Extra Terrestrial Intelligence Project,media,inception,1993,date,18402
+oil boom,concept,country,America,loc,18402
+1999,time,point in time,1999,date,9348
+Guy Foucher,per,occupation,auto mechanic,concept,9348
+John Netherwood,media,spouse,Leann,media,139408
+Leann,media,spouse,John Netherwood,media,139408
+Star White Socks,org,sport,baseball,concept,139408
+Arthur Rimbaud,per,influenced by,Paul Verlaine,per,281
+Hollywood,loc,located in the administrative territorial entity,New York,loc,281
+Casey Ryback,per,military branch,Navy SEAL,concept,5967
+Steven Lidz,media,author,Todd Weiser,per,5967
+Issac Mizrahi,media,creator,Tad Dibbern,per,79593
+Paul Sutton,per,conflict,World War II,eve,79593
+ice caps,concept,part of,Earth,cel,47939
+Desperate Pinnock,media,characters,Thaddeus Thomas,media,47939
+Wild Bill Hickock,per,occupation,gunslinger,concept,36834
+Andrew Crocker-Harris,per,spouse,Laura,per,36834
+Scout leader,concept,field of this occupation,scout group,concept,9090
+Colonel Kotov,media,publication date,1936,date,9090
+war in Bosnia,eve,participant,Macedonia,loc,3512
+American boy,media,instance of,film,concept,3512
+Bryan Madison,per,child,Billy Madison,per,52856
+Harry Tucker,media,performer,Alicia Silverstone,per,52856
+Holly,media,residence,Los Angeles,loc,77350
+AIDS,dis,symptoms and signs,bigoted,concept,77350
+Susan,per,child,Rebecca,per,9560
+Circle Of Friends,media,publication date,1950,date,9560
+Dante and Randal,media,occupation,counter jockey,concept,9804
+John Arnold DeMarco,per,spouse,Jack Mickler,per,9804
+sexual harassment,concept,subclass of,sued,concept,31611
+Kris,media,occupation,cop,concept,31611
+Pete Nessip,media,member of,Snipes,media,65796
+Johnny Destiny,media,significant event,Plymouth RoadRunner,media,65796
+tortured,concept,has cause,torture,concept,62488
+Dolores Claiborne,per,child,Selena,per,62488
+Lloyd and Harry,org,instance of,stupidity,concept,10531
+Taipei,loc,country,Taiwan,loc,10531
+Exotica,media,instance of,strip club,concept,11929
+Lisa,media,occupation,head mistress,concept,11929
+worst director of all time,concept,genre,B-movies,concept,8467
+French Kiss,media,director,Kasdan,per,8467
+French Kiss,media,narrative location,Paris,loc,8467
+Bodyguard,media,director,Kasdan,per,8467
+Mickey Gordon,per,sport,basketball,concept,10451
+Mickey Gordon,per,occupation,referee,concept,10451
+referee,concept,field of this occupation,basketball,concept,10451
+John,misc,child,Teenager Angus,misc,10451
+Goofy,media,unmarried partner,Roxanne,media,20156
+Hatch Harrison,per,child,Regina,per,20156
+Thomas Johnson,per,cause of death,auto accident,concept,18395
+Farinelli,media,publication date,1994,date,18395
+Farinelli,media,genre,biopic film,concept,18395
+Farinelli,per,voice type,castrato,concept,18395
+Gordy,concept,instance of,talking pig,concept,522
+Camelot,org,follows,Toyland,org,522
+Teddy Woods,per,convicted of,murder,concept,397
+Arthur Agee,per,sport,basketball,concept,397
+William Gates,per,sport,basketball,concept,397
+Juliet Hulme,media,unmarried partner,Pauline Parker,media,10525
+Pauline Parker,media,unmarried partner,Juliet Hulme,media,10525
+affluent,loc,located in the administrative territorial entity,Pennsylvania,loc,10525
+Ludwig van Beethoven,per,different from,Beethoven,per,27985
+Beethoven,per,different from,Ludwig van Beethoven,per,27985
+Camp Hope,org,founded by,Tony,per,27985
+Ninja,concept,location,Tokyo,loc,15789
+Albert Einstein,per,occupation,physicist,concept,15789
+betrayal,concept,subclass of,loneliness,concept,27303
+Thomas Jefferson,per,unmarried partner,Maria Cosway,per,27303
+Johnny and Kamal,org,headquarters location,New York,loc,21183
+fertility research,concept,subclass of,scientist,concept,21183
+Bobby Earl,per,convicted of,murder,concept,10954
+Belasco,media,enemy of,King Arthur,media,10954
+Jimmy Kilmartin,concept,residence,Queens,loc,47867
+Astoria,loc,located in the administrative territorial entity,Queens,loc,47867
+borough,loc,located in the administrative territorial entity,New York City,loc,47867
+Queens,loc,located in the administrative territorial entity,New York City,loc,47867
+Queens,loc,instance of,borough,loc,47867
+Princess Leia,media,unmarried partner,Luke Skywalker,media,47867
+Princess Leia,media,unmarried partner,Han Solo,media,47867
+Luke Skywalker,media,unmarried partner,Princess Leia,media,47867
+Luke Skywalker,media,enemy of,Han Solo,media,47867
+Han Solo,media,unmarried partner,Princess Leia,media,47867
+Jo,per,sibling,Meg,per,11
+Jo,per,sibling,Beth,per,11
+Jo,per,sibling,Amy,per,11
+Meg,per,sibling,Jo,per,11
+Meg,per,sibling,Beth,per,11
+Meg,per,sibling,Amy,per,11
+Beth,per,sibling,Jo,per,11
+Beth,per,sibling,Meg,per,11
+Beth,per,sibling,Amy,per,11
+Amy,per,sibling,Jo,per,11
+Amy,per,sibling,Meg,per,11
+Amy,per,sibling,Beth,per,11
+Sara Crewe,per,educated at,boarding school,concept,11
+Ken Loach,per,country of citizenship,British,loc,9587
+infidelity,concept,subclass of,paranoid,concept,9587
+Tita,media,spouse,Pedro,media,19101
+Pedro,media,spouse,Tita,media,19101
+1900s,time,point in time,1900,date,19101
+Benson Winifred Payne,per,military rank,Major,per,49980
+hit-man,concept,opposite of,father,concept,49980
+Mousie and Sad Girl,org,narrative location,Los Angeles,loc,17961
+Mike Gambril,per,unmarried partner,Terry McKay,per,17961
+Terry McKay,per,unmarried partner,Mike Gambril,per,17961
+Margaret Lewin,per,spouse,Charles,per,18183
+Charles,per,spouse,Margaret Lewin,per,18183
+West End play,org,author,Alan Bennett,per,18183
+Mary Shelley,per,notable work,Frankenstein,concept,4476
+Frankenstein,concept,author,Mary Shelley,per,4476
+Indian Guides,media,characters,Ben Archer,media,4476
+Christmas,concept,instance of,holiday,concept,11008
+strip,concept,subclass of,prostitute,concept,11008
+Susan Walker,per,unmarried partner,Santa Claus,misc,47504
+Gwyn Marcus,per,spouse,Matt,per,47504
+Chucho,per,sibling,Paco,per,32325
+Chucho,per,sibling,Memo,per,32325
+Chucho,per,sibling,Toni,per,32325
+Paco,per,sibling,Chucho,per,32325
+Paco,per,sibling,Memo,per,32325
+Paco,per,sibling,Toni,per,32325
+Memo,per,sibling,Chucho,per,32325
+Memo,per,sibling,Paco,per,32325
+Memo,per,sibling,Toni,per,32325
+Toni,per,sibling,Chucho,per,32325
+Toni,per,sibling,Paco,per,32325
+Toni,per,sibling,Memo,per,32325
+madman,concept,subclass of,murderer,concept,32325
+Toby,media,spouse,Carl,media,43742
+Nell,media,instance of,hermit,concept,43742
+New Jersey Drive,media,publication date,1995,date,28313
+New York City,loc,country,America,loc,28313
+An experiment gone awry,media,cast member,Elizabeth Hurley,per,11318
+An experiment gone awry,media,cast member,Craig Fairbrass,per,11318
+An experiment gone awry,media,cast member,Keith Allen,per,11318
+Cyborg Wars,eve,participant,Humans,concept,11318
+Laura San Giacomo,media,cast member,Paul Rhys,per,3036
+Laura San Giacomo,media,cast member,Michael O'Keefe,per,3036
+Laura San Giacomo,media,cast member,Fisher Stevens,per,3036
+psychopathic serial murderers,concept,subclass of,lovers,concept,3036
+Faith Corvatch,media,unmarried partner,Peter Wright,media,40490
+Auckland,loc,country,New Zealand,loc,40490
+coed,concept,instance of,personality,concept,24070
+Sam Daniels,per,military rank,Col,concept,24070
+Mathilda,per,employer,DEA,concept,6950
+Juan Raul Perez,per,spouse,Evita Perez,per,6950
+Evita Perez,per,spouse,Juan Raul Perez,per,6950
+Hattie and Stephanie,media,screenwriter,Brian Whiting,per,101
+caper,concept,subclass of,comedic,concept,101
+Panther,media,narrative location,Oakland,loc,63020
+Beijing,loc,country,Chinese,loc,63020
+Greg Pilkington,per,religion,Catholic,concept,2307
+Quiz Show,media,publication date,1994,date,2307
+Riyo,per,place of birth,Yokohama,loc,680
+Margot de Valois,per,sibling,Charles IX,per,680
+Margot de Valois,per,sibling,Henri of Navarre,per,680
+Charles IX,per,sibling,Margot de Valois,per,680
+Charles IX,per,sibling,Henri of Navarre,per,680
+Henri of Navarre,per,sibling,Margot de Valois,per,680
+Henri of Navarre,per,sibling,Charles IX,per,680
+quick-draw,concept,subclass of,elimination,concept,41478
+Paris Fashion Week,media,main subject,fashion,concept,41478
+Red This,media,director,Kieślowski,per,25296
+death,concept,opposite of,life,concept,25296
+Karol Karol,per,spouse,Dominique,per,40156
+Dominique,per,spouse,Karol Karol,per,40156
+fireworks,concept,subclass of,factory,concept,40156
+Harry Habert,per,employer,Ward brothers,media,11450
+Peter Pratman,per,medical condition,autistic,concept,11450
+Saturday Night Live,concept,characters,Stuart Smalley,media,30304
+Speed the turtle,misc,sibling,Puffin the bird,misc,30304
+Puffin the bird,misc,sibling,Speed the turtle,misc,30304
+Donegal,loc,country,Ireland,loc,10452
+May Munro,media,employer,Ray Quick,media,10452
+ancient Egyptians,loc,country,Egypt,loc,12106
+Santa Claus,misc,set during recurring event,Christmas Eve,concept,12106
+Andy Dufresne,per,place of detention,Shawshank prison,per,161495
+flatmate,concept,different from,flatmate dead,concept,161495
+Vincent,media,sibling,Clay,media,3586
+Clay,media,sibling,Vincent,media,3586
+Havana,loc,country,Cuba,loc,3586
+Strawberry and Chocolate,media,publication date,1979,date,3586
+studio assistant,concept,location,Hollywood,loc,110
+The Sum of Us,org,country of origin,Aussie,loc,110
+Main Man,loc,located in the administrative territorial entity,Washington,loc,108
+Fugui,per,spouse,Jiazhen,per,108
+Jiazhen,per,spouse,Fugui,per,108
+water supply,concept,subclass of,mega-corporation,concept,27993
+Collector,concept,instance of,demon,concept,27993
+Jean-Luc Picard,media,member of,Enterprise-D,media,31439
+A strange funeral director,media,main subject,African American,concept,31439
+Vivienne Haigh-Wood,per,spouse,TS Eliot,per,9067
+village,concept,country,American,loc,9067
+Tommy Callahan,misc,instance of,Party animal,concept,9059
+Chekhov,per,notable work,Uncle Vanya,org,9059
+Uncle Vanya,org,author,Chekhov,per,9059
+Michael Chambers,media,unmarried partner,Tommy Dundee,media,193
+Five young marines on a suicide mission in Vietnam,concept,country,Vietnam,loc,193
+Arnie,media,sibling,Gilbert,media,25066
+LETAC,org,industry,virtual reality,concept,25066
+Peter,media,occupation,transit worker,concept,46797
+Vietnam War,eve,point in time,1970,date,46797
+Jade Li,per,country of citizenship,Chinese,loc,12122
+Muriel’s Wedding,media,director,P.J.Hagan,per,12122
+summer,concept,follows,summer,concept,11381
+Dan Marino,per,member of sports team,Miami Dolphins,org,11381
+Alice Springs,loc,instance of,resort town,concept,32636
+Chronicles the early days of The Beatles,media,cast member,Stephen Dorff,per,32636
+Chronicles the early days of The Beatles,media,cast member,Ian Hart,per,32636
+Chronicles the early days of The Beatles,media,cast member,Sheryl Lee,per,32636
+buttonhole,concept,part of,wheelchair,concept,36141
+David Shayne,per,occupation,playwright,concept,36141
+Jack Ryan,per,employer,CIA,concept,95963
+Jerome Clifford,per,occupation,lawyer,concept,95963
+Manny Singer,per,child,Molly,per,1587
+Spike Lee,per,genre,jazz,concept,1587
+Eric Draven,per,genre,rock,concept,9271
+Al Stump,per,occupation,sports-writer,concept,9271
+classic cartoon,media,characters,Flintstones,media,2064
+Forrest Gump,media,instance of,story,concept,2064
+Four Weddings And A Funeral,media,genre,comedy,concept,19855
+Omar Epps,per,educated at,Columbus,loc,19855
+Rosaria,per,child,Lisette,per,712
+Sabrina Peterson,media,unmarried partner,Peter Brackett,media,712
+Peter Brackett,media,unmarried partner,Sabrina Peterson,media,712
+Charlie Lang,media,residence,New York City,loc,16295
+Mowgli,media,spouse,Kitty,media,16295
+Kitty,media,spouse,Mowgli,media,16295
+Triumph of the Will,media,country of origin,Nazi Germany,concept,48992
+Simba,misc,instance of,lion cub,concept,48992
+Little Buddha,media,cast member,Keanu Reeves,per,10879
+Little Buddha,media,cast member,Bridget Fonda,per,10879
+Little Buddha,media,director,Bernardo Bertolucci,per,10879
+Freddy's back,media,characters,Nancy,media,10879
+Loki,misc,instance of,Norse god,concept,10660
+Winner Take All,concept,subclass of,poker,concept,10660
+Dorothy Parker,per,member of,Algonquin Round Table,org,10714
+Frank Drebin,media,spouse,Jane,media,10714
+Henry Hackett,per,employer,New York City tabloid,media,41647
+post-collegiate blues,concept,subclass of,blues,concept,41647
+Michael,per,spouse,Suzanne,per,8587
+Suzanne,per,spouse,Michael,per,8587
+Richie Rich,per,spouse,Claudia Schiffer,per,8587
+Claudia Schiffer,per,spouse,Richie Rich,per,8587
+family,concept,part of,family,concept,1689
+Gail,per,sport,rafting,concept,1689
+Jack Traven,per,member of,SWAT,concept,11596
+Michael Keaton,per,occupation,speechwriter,concept,11596
+fend for his life,concept,part of,security agency,concept,854
+Harry Tasker,per,occupation,secret agent,concept,854
+alcoholism,concept,subclass of,addictions,concept,9359
+Will Randall,media,instance of,werewolf,concept,9359
+Wyatt Earp,per,genre,Western revival,concept,23333
+Nelson Crowe,per,employer,CIA,concept,23333
+Alfie Byrne,per,country of citizenship,Ireland,loc,36593
+threats to kill him,concept,subclass of,terrorists,concept,36593
+Shame,media,enemy of,Peaches,media,12280
+The Disco Years,media,publication date,1978,date,12280
+Napoleonic war,eve,participant,French,loc,2788
+Three strippers seeking thrills,concept,subclass of,strippers,concept,2788
+fears,concept,facet of,love,concept,41580
+stop motion,concept,subclass of,animation,concept,41580
+M. Bison,per,occupation,Dictator,concept,315
+Cosmo,media,instance of,bookie,concept,315
+Jackie and Eugene,org,has quality,mystical wind tunnel,concept,22067
+mock kidnapping,concept,subclass of,robbery,concept,22067
+nightmare,concept,subclass of,terror,concept,18242
+Frank Thomas,per,partner in business or sport,Ollie Johnston,per,18242
+Ollie Johnston,per,partner in business or sport,Frank Thomas,per,18242
+Texas Rangers,org,field of work,runaway teenage girl,concept,11667
+caretaker,concept,subclass of,television star,concept,11667
+Matteo Juarez,per,occupation,detective,concept,32502
+ratings machine,concept,part of,television,concept,32502
+Greed and playing into the hand of providence,concept,author,Jorge Ibarguengoitia,per,267188
+assassination of Malcolm X,eve,point in time,"February 21, 1965",date,267188
+Nakano,misc,instance of,Japanese sorcerer,concept,28732
+Federal Hill,loc,country,Italian,loc,28732
+Sutter Cane,per,genre,hack horror,concept,75555
+Lane Frost,per,spouse,Cody Lambert,per,75555
+Tuff Hedeman,per,spouse,Cody Lambert,per,75555
+Cody Lambert,per,spouse,Lane Frost,per,75555
+security guard,concept,sport,basketball,concept,42981
+Pubert,media,spouse,Morticia,media,42981
+Morticia,media,spouse,Pubert,media,42981
+Stand up comedy,media,director,Martin Lawrence,per,278939
+lawyer,concept,opposite of,husband,concept,278939
+husband,concept,opposite of,lawyer,concept,278939
+Lone Rangers,org,genre,heavy-metal,concept,291731
+Jimmy Dolan,per,sport,basketball,concept,291731
+Gina Garret,per,spouse,Bill,per,226229
+Bill,per,spouse,Gina Garret,per,226229
+wild west,loc,located in the administrative territorial entity,Colorado,loc,226229
+Ted Boynton,per,occupation,salesman,concept,203119
+courage,concept,part of,lifetime,concept,203119
+Jed Clampett,per,residence,Beverly Hills,loc,172923
+Axel Foley,per,significant person,Billy Rosewood,per,172923
+horse,concept,manufacturer,Black Beauty,misc,316098
+Emma,media,medical condition,blind,concept,316098
+Blown Away,media,characters,Jimmy Dove,per,14522
+Pete Bell,per,sport,basketball,concept,14522
+Hank Marshall,per,spouse,Carly,per,26203
+Steve Malone,concept,employer,Environmental Protection Agency,concept,26203
+besotted,concept,has cause,besotted,concept,178
+1960s,concept,point in time,1960,date,178
+fishing boat,concept,part of,crew,concept,19819
+Marilyn Monroe,per,work period (start),1950,date,19819
+Puerto-Rican,per,occupation,con,concept,57834
+desert,loc,located in the administrative territorial entity,Arizona,loc,57834
+Pogue,concept,instance of,private eye,concept,4722
+Gabe Walker,per,partner in business or sport,Hal,per,4722
+Hal,per,partner in business or sport,Gabe Walker,per,4722
+Saturday Night Live,concept,characters,Beldar and Prymatt,media,18215
+Bill Capa,per,occupation,psychiatrist,concept,18215
+Jake Stone,media,occupation,Hard-as-nails cop,concept,1607
+Nacho Salazar,per,sport,rodeo,concept,1607
+Los Angeles,loc,located in the administrative territorial entity,New York,loc,26391
+Bill Mitchell,per,position held,President of the United States,concept,26391
+Bob Alexander,per,position held,Chief of Staff,per,26391
+Randall Floyd,per,date of death,1976,date,117553
+Simon Phoenix,per,cause of death,cryogenically frozen,concept,117553
+Endless Summer,media,publication date,1966,date,6075
+Sissy Hankshaw,media,performer,Uma Thurman,per,6075
+Sissy Hankshaw,media,performer,John Hurt,per,6075
+Sissy Hankshaw,media,unmarried partner,Bonanza Jellybean,media,6075
+Bonanza Jellybean,media,performer,Rain Phoenix,per,6075
+Basic Instinct,media,genre,murder mysteries,concept,11310
+Sleeping With The Enemy,media,genre,murder mysteries,concept,11310
+Shitou,per,spouse,Juxian,per,11310
+Juxian,per,spouse,Shitou,per,11310
+Peter,media,spouse,Kathy,media,18658
+Max Klein,media,spouse,Carla Rodrigo,media,18658
+Ice Cold,per,part of,N.W.H.,org,9350
+Tone-Def,per,part of,N.W.H.,org,9350
+Tasty Taste,per,part of,N.W.H.,org,9350
+thesis paper,concept,part of,Harvard,org,9350
+Kay,media,spouse,Arlis,media,9612
+Edwina,per,occupation,Scandal,concept,9612
+Roosevelt Island,loc,located in the administrative territorial entity,N.Y.,loc,2124
+Mitch McDeere,per,occupation,Law,concept,2124
+Jesse,media,enemy of,Rae Lindley,media,9024
+street bum,concept,sport,chess,concept,9024
+Richard Kimble,per,convicted of,murder,concept,37233
+Apache Indians,per,subclass of,Apache,concept,37233
+Doc McCoy,media,spouse,Jack Benyon,media,1634
+coin heist,concept,participant,con,concept,1634
+Max,media,unmarried partner,Ely,media,13815
+Ely,media,unmarried partner,Max,media,13815
+Morgan Leafy,per,occupation,secretary,concept,13815
+Arthur Fanshawe,per,sport,snobbish,concept,13815
+guilty,concept,opposite of,guilty,concept,5503
+homeless men,concept,subclass of,recreation,concept,5503
+Le Ly,per,country of citizenship,Vietnam,loc,35588
+Topper Harley,per,employer,CIA,concept,35588
+Hens Night,concept,subclass of,fantasies,concept,2087
+Taff's Well,loc,historic county,Glamorgan,loc,2087
+Garth Hill,loc,historic county,Glamorgan,loc,2087
+Llanrhaeadr-ym-Mochnant,loc,located in the administrative territorial entity,Powys,loc,2087
+Llansilin,loc,located in the administrative territorial entity,Powys,loc,2087
+rancher,concept,subclass of,family,concept,41579
+House Party,media,performer,Kid &amp; Play,org,41579
+House Party,media,publication date,1990,date,41579
+stock scam,concept,subclass of,business graduate,concept,18620
+Beth,per,child,Jeannie,per,18620
+Bones Conway,per,spouse,Jack Kaufman,per,41006
+Jack Kaufman,per,spouse,Bones Conway,per,41006
+Frank Horrigan,per,employer,Secret Service,concept,41006
+Gerry Conlon,per,place of birth,Belfast,loc,4916
+The Inkwell,media,publication date,1976,date,4916
+Tina Turner,per,spouse,Ike Turner,per,2019
+Ike Turner,per,spouse,Tina Turner,per,2019
+Jimmy Alto,per,occupation,actor,concept,2019
+Frank,media,sibling,Mike,media,31642
+Frank,media,sibling,John,media,31642
+Frank,media,sibling,Rey,media,31642
+Mike,media,sibling,Frank,media,31642
+Mike,media,sibling,John,media,31642
+Mike,media,sibling,Rey,media,31642
+John,media,sibling,Frank,media,31642
+John,media,sibling,Mike,media,31642
+John,media,sibling,Rey,media,31642
+Rey,media,sibling,Frank,media,31642
+Rey,media,sibling,Mike,media,31642
+Rey,media,sibling,John,media,31642
+dinosaur,concept,has quality,prehistoric DNA,concept,31642
+serial killer,concept,field of this occupation,murder,concept,9255
+Zed,media,performer,Jean-Hugues Anglade,per,9255
+bildungsroman,media,author,A. E. Hotchner,per,26271
+Lassie,media,cast member,Thomas Guiry,per,26271
+Jack Slater,media,genre,action hero,concept,10612
+Michael Chapman,per,sibling,Ed,per,10612
+Lightning Jack Kane,media,country of citizenship,Australia,loc,9593
+Rene Gallimard,per,country of citizenship,French,loc,9593
+sperm donor,concept,subclass of,sperm,concept,42580
+Jed,media,occupation,doctor,concept,42580
+Justin McLeod,media,convicted of,involuntary manslaughter,concept,22317
+foul play,concept,facet of,middle-aged couple,concept,22317
+Menace II Society,org,genre,coming of age,concept,1413
+Menace II Society,org,cast member,Tyrin Turner,per,1413
+David Grant,media,performer,Kurt Russell,per,1413
+torrid affair,concept,part of,pre-war Japan,concept,12121
+Jackie and Michael,org,instance of,law firm,concept,12121
+Hero,media,spouse,Claudio,media,2246
+Claudio,media,spouse,Hero,media,2246
+Mr Jones,media,occupation,doctor,concept,2246
+bowling-alley,concept,used by,Electrician Gus,media,10502
+Daniel Hillard,per,occupation,nanny,concept,10502
+beating,concept,subclass of,rape,concept,10440
+US Army,concept,conflict,World War II,eve,10440
+Peter and Katherine Witner,org,instance of,super-yuppies,concept,9516
+John Robbins,per,military branch,Marine,concept,9516
+his parents,concept,child,North,media,2320
+Sasha,per,place of death,Constantinople,loc,2320
+Marshal,concept,next lower rank,honorable,per,5879
+lawyer,concept,part of,law firm,concept,5879
+Ada McGrath,per,child,Flora,per,83718
+Justice,per,ethnic group,African-American,concept,83718
+pressures,concept,sport,football,concept,11971
+invaded,concept,location,Earth,cel,11971
+WBN,org,inception,1939,date,2625
+cat burglar,concept,facet of,Christmas Eve,concept,2625
+butler,concept,subclass of,housekeeper,concept,31911
+Danny DeVito,per,place of birth,Detroit,loc,31911
+John Conner,per,occupation,detective,concept,788
+Kellogg spa,loc,located in the administrative territorial entity,"Battle Creek, Michigan",loc,788
+Delta City,media,located in the administrative territorial entity,Detroit,loc,7007
+King John,per,position held,Sheriff of Rottingham,per,7007
+hit-woman,concept,subclass of,assassinate,concept,10467
+Nazi skinheads in Melbourne,concept,subclass of,skinhead,concept,10467
+Lothario,media,characters,Ricky,media,5550
+Notre Dame,media,sport,football,concept,5550
+Little Leroy,media,residence,Fort Washington Shelter for Men,loc,8005
+gay,concept,subclass of,promiscuous,concept,8005
+Oskar Schindler,per,conflict,World War II,eve,2088
+George Steinbrenner,per,member of sports team,Yankees,org,2088
+Bobby Fischer,per,occupation,chess prodigy,concept,10412
+postal officer,concept,part of,difficult relationship,concept,10412
+castle,loc,located in the administrative territorial entity,England,loc,47889
+obscene phone calls,concept,part of,picture perfect middle class family,concept,47889
+1930's,concept,point in time,1930,date,14534
+C.S. Lewis,per,spouse,Joy Gresham,per,14534
+Joy Gresham,per,spouse,C.S. Lewis,per,14534
+Raymond Carver,per,genre,prose poem,concept,56583
+Michael McCann,media,child,Matilda,media,56583
+Anthony Campion,per,spouse,Estella,per,41878
+Estella,per,spouse,Anthony Campion,per,41878
+Sidney Poitier,per,occupation,black con artist,concept,41878
+Annie,media,narrative location,Seattle,loc,424
+balcony,concept,part of,apartment,concept,424
+smog-choked dystopian Los Angeles of 2019,concept,point in time,2019,date,35233
+South Dakota,loc,capital,Los Angeles,loc,35233
+Mrs. X,per,occupation,serial killer,concept,14291
+Tom Hardy,media,unmarried partner,Jo Christman,media,14291
+Diane,media,unmarried partner,Selim,media,103413
+Selim,media,unmarried partner,Diane,media,103413
+Mario and Luigi,org,narrative location,Brooklyn,loc,103413
+Mason,media,residence,Pacific Northwest,loc,11236
+KGB,concept,country,Russia,loc,11236
+vignette,concept,subclass of,vignette,concept,11592
+Eddy and Stuart,org,instance of,dormitory suite,concept,11592
+Halloween Town,media,characters,Jack Skellington,media,20967
+Richelieu,per,position held,Cardinal,concept,20967
+Wyatt Earp,media,sibling,Morgan,media,10635
+Wyatt Earp,media,sibling,Virgil,media,10635
+Morgan,media,sibling,Wyatt Earp,media,10635
+Morgan,media,sibling,Virgil,media,10635
+Virgil,media,sibling,Wyatt Earp,media,10635
+Virgil,media,sibling,Morgan,media,10635
+Valerie,media,occupation,juror,concept,10635
+Clarence,media,location,Alabama,concept,9479
+James Carville,per,occupation,spin doctor,concept,9479
+George Stephanopoulos,per,occupation,spin doctor,concept,9479
+Colin Tinto,per,genre,Fantasy,concept,10057
+affairs,concept,facet of,writer,concept,10057
+Beal Bean,media,genre,soap opera,concept,11969
+"This lyrical, modern-day film noir",media,cast member,Anthony LaPaglia,per,11969
+"This lyrical, modern-day film noir",media,cast member,Peter Boyle,per,11969
+"This lyrical, modern-day film noir",media,cast member,Mimi Rogers,per,11969
+middle child,concept,follows,7th grader,concept,41590
+miner,concept,field of this occupation,coal,concept,41590
+Rock Reilly,media,spouse,Eddie Devane,media,319
+Eddie Devane,media,spouse,Rock Reilly,media,319
+Cronos device,concept,instance of,hellish machine,concept,319
+Naked in New York,media,characters,Jake,media,26408
+Nicolas,per,child,Ramon,per,26408
+Birmingham,loc,twinned administrative body,Blackpool,loc,15139
+Billy Heywood,per,member of sports team,Minnesota Twins,org,15139
+Stocholm,loc,inception,1920,date,161158
+Deric,per,part of,Diana and Deric,org,161158
+exchange student,concept,sport,football,concept,218473
+Naples,loc,country,Italian,loc,218473
+Raymond Aibelli,media,student,Toni Peck,media,85247
+Our Gang,media,publication date,1920,date,85247
+Mietek,per,occupation,tailor,concept,11446
+Andre,concept,point in time,1962,date,11446
+rackets,concept,part of,Mafia,concept,51980
+Caraboo,per,residence,Bristol,loc,51980
+gays,concept,subclass of,LGBT,org,24405
+lesbians,concept,subclass of,LGBT,org,24405
+Jamal,per,sibling,Felix,per,24405
+Felix,per,sibling,Jamal,per,24405
+Nanni Moretti,per,occupation,director,concept,11655
+Charlotte,media,medical condition,dwarf,concept,11655
+70's TV family,concept,end time,1990,date,25403
+Kevin McCallister,media,significant event,Christmas vacation,concept,25403
+Oda Mae Brown,per,occupation,psychic,concept,124304
+Princess Jasmine,media,spouse,Aladdin,media,124304
+Aladdin,media,spouse,Princess Jasmine,media,124304
+Sarah Connor,media,child,John,media,9066
+John Dunbar,per,conflict,Civil War,eve,9066
+amnesiac,concept,subclass of,drug operation,concept,771
+Dark Knight of Gotham City,media,narrative location,Gotham City,media,771
+Dark Knight of Gotham City,media,enemy of,Joker,media,771
+Joker,media,enemy of,Dark Knight of Gotham City,media,771
+Hannibal Lecter,media,occupation,psychiatrist,concept,251
+Snow White,misc,member of,house of seven dwarfs,concept,251
+castle,loc,owned by,prince,concept,812
+Pinocchio,misc,relative,Blue Fairy,media,812
+Vivian Ward,media,unmarried partner,Edward Lewis,media,280
+Nikolai,media,performer,Sergei Dontsov,per,280
+Pike Bishop,media,performer,William Holden,per,581
+Deke Thornton,media,performer,Robert Ryan,per,581
+Watty Watts,media,enemy of,Billy Mack Black,media,581
+Billy Mack Black,media,enemy of,Watty Watts,media,581
+Chinese film renaissance of the 1990s,time,point in time,1990,date,80350
+Art Kane,per,spouse,Milt Hinton,per,80350
+Donny,per,child,Emma,per,268
+Melanie Parker,per,spouse,Jack Taylor,per,268
+Jack Taylor,per,spouse,Melanie Parker,per,268
+father,per,instance of,child,concept,274
+Turn-of-the-century love story,concept,main subject,doctor,concept,274
+Police Chief Marge,media,characters,Jerry,media,408
+Your favorite talking animals are back!,media,cast member,Ralph Waite,per,408
+Your favorite talking animals are back!,media,cast member,Sally Field,per,408
+Your favorite talking animals are back!,media,cast member,Michael J. Fox,per,408
+horror,concept,subclass of,eroticism,concept,10020
+Pinhead,per,ethnic group,Cenobite,concept,10020
+Tom Thompson,per,occupation,architect,concept,10895
+Jane Eyre,media,relative,Mrs. Reed,media,10895
+Mrs. Reed,media,relative,Jane Eyre,media,10895
+experiment,concept,facet of,LSD,concept,114
+chicken plucker,concept,country,Swiss,loc,114
+Madame Adelaide Bonfamille,per,unmarried partner,Thomas O'Malley Cat,misc,41043
+Marisa Paredes,per,genre,romance novels,concept,41043
+Marisa Paredes,per,country of citizenship,Spain,loc,41043
+twin-brother,media,occupation,gallerist,concept,10112
+Jack Cooper,per,position played on team / speciality,pitcher,concept,10112
+Patagonia,loc,located on terrain feature,South America,loc,4307
+Patagonia,loc,located in the administrative territorial entity,Argentinian,loc,4307
+Patagonia,loc,located in the administrative territorial entity,Chile,loc,4307
+Argentinian,loc,diplomatic relation,Chile,loc,4307
+Chile,loc,diplomatic relation,Argentinian,loc,4307
+Antoine,media,set during recurring event,Christmas,concept,4307
+A Modern Affair,media,cast member,Stanley Tucci,per,46029
+A Modern Affair,media,cast member,Lisa Eichhorn,per,46029
+Prison guard,concept,subclass of,inmate,concept,46029
+adulthood,concept,follows,childhood,concept,32308
+Darnell Wright,media,occupation,Nightclub manager,concept,32308
+rightwing,concept,part of,political,concept,88893
+grisly murder,concept,participant,bishop,concept,88893
+Easter,concept,part of,weekend,concept,52873
+Farmer,media,author,Jim Harrison,per,52873
+Gabriel's Horn,media,characters,Charlie and Itchy,org,123505
+Homage to Catalonia,media,author,George Orwell,per,123505
+New Year's Eve,concept,follows,New Year's,concept,340210
+dinosaur,concept,part of,prehistoric,concept,340210
+Earl Pilcher Jr.,per,sibling,Ray,per,44281
+first person narrative,concept,subclass of,imagination,concept,44281
+Ernie bilko,per,member of,ragtag,concept,28121
+Jack,media,spouse,Sarah,media,28121
+Girl 6,media,publication date,1996,date,12520
+Girl 6,media,director,Spike Lee,per,12520
+Girl 6,media,cast member,Theresa Randle,per,12520
+Girl 6,media,screenwriter,Suzan-Lori Parks,per,12520
+Girl 6,media,composer,Prince,per,12520
+Girl 6,media,publication date,1996,date,12520
+Girl 6,media,cast member,Quentin Tarantino,concept,12520
+Girl 6,media,cast member,Ron Silver,per,12520
+1996 Cannes Film Festival,eve,point in time,1996,date,12520
+murder,concept,subclass of,murder,concept,12520
+Patricia,per,child,Charlotte,per,1592
+Troubled Roula,media,characters,Leon,media,1592
+Mr Arnaud,per,occupation,judge,concept,166901
+"""friendly fire"" mistake",concept,military branch,US Army,concept,166901
+Ethan Hunt,per,field of work,crack espionage,concept,36447
+traditional burial ritual,concept,country,Iceland,loc,36447
+Mrs. Allworthy,media,occupation,prostitute,concept,19042
+anorexic,concept,subclass of,writer,concept,19042
+Bowen,media,enemy of,Draco,media,38884
+Draco,media,enemy of,Bowen,media,38884
+The deportation of 4000 Jews from Budapest to Auschwitz in July 1944,concept,author,George Tabori,per,38884
+New York Knicks,org,sport,basketball,concept,18989
+Zulu,concept,country,South Africa,loc,18989
+Billy Apples,media,screenwriter,Graham Wilson Jr.,per,10801
+Tom Ripley,media,occupation,forger,concept,10801
+Tom Ripley,media,occupation,forger,concept,10801
+Anton Chekhov,per,notable work,Uncle Vanya,org,54285
+Uncle Vanya,org,author,Anton Chekhov,per,54285
+James,media,instance of,orphan boy,concept,54285
+break up,concept,has cause,break up,concept,8840
+pill,concept,part of,pharmaceutical,concept,8840
+death,concept,different from,suicide,concept,278978
+Communist resistance in WWII,concept,location,Belgrade,loc,278978
+WWII,eve,location,Europe,loc,124625
+Iron Hand,concept,sport,kumite,concept,124625
+Harihar,per,occupation,poet,concept,11107
+Apu,media,occupation,writer,concept,11107
+This Island Earth,media,cast member,Mike Nelson,per,16417
+Mira Sorvino,per,award received,Academy Award,concept,16417
+Michael Jordan,per,sport,basketball,concept,70934
+Durand-Durand,media,part of,far future,concept,70934
+Mexican jail,concept,country,American,loc,10363
+ichthyologist,concept,studies,monster,concept,10363
+Sling Blade,media,main subject,Karl Childers,per,161070
+Matt Keeslar,media,spouse,Victoria Smurfit,media,161070
+Victoria Smurfit,media,spouse,Matt Keeslar,media,161070
+Alphaville,media,characters,Von Braun,media,10539
+Lucien Cordier,per,date of birth,1938,date,10539
+River Araguaia,loc,located in the administrative territorial entity,Mato Grosso,loc,10543
+World War II,eve,participant,Allied Forces,concept,10543
+Allied Forces,concept,conflict,World War II,eve,10543
+Lesbian,concept,subclass of,lust,concept,18414
+friends,concept,part of,gathering,concept,18414
+Chekhov,per,notable work,Uncle Vanya,media,47502
+Uncle Vanya,media,author,Chekhov,per,47502
+Five Green Berets,media,country,Vietnam,loc,47502
+Barbara,per,spouse,Harald,per,11902
+Harald,per,spouse,Barbara,per,11902
+Hugh Winterbourne,media,spouse,Patricia,media,11902
+Patricia,media,spouse,Hugh Winterbourne,media,11902
+Mario Van Peebles,media,instance of,android fighting-machine,concept,83857
+Columbus High School,loc,located in the administrative territorial entity,Miami,loc,83857
+Mary Giordano,media,characters,Jerry Gunn,media,33245
+Eunice,media,unmarried partner,Judith,media,33245
+Sam Clayton,media,performer,Vincent D'Onofrio,per,124460
+Sam Clayton,media,spouse,Freddie,media,124460
+Sam Clayton,media,spouse,Jiaks,media,124460
+Freddie,media,spouse,Sam Clayton,media,124460
+Freddie,media,performer,Vincent D'Onofrio,per,124460
+Jiaks,media,performer,Keanu Reeves,per,124460
+discord of 1940 Paris,eve,country,France,loc,124460
+Kendall,media,performer,Patricia Royce,per,27281
+Melissa Lefevre,media,characters,Angus,media,27281
+Adolf Daens,per,member of political party,Christian Democrats,org,105045
+old married man,concept,subclass of,married man,concept,105045
+John Baker Jr.,media,characters,Patty Vare,media,40001
+Golden Dragon,misc,sport,martial arts,concept,40001
+Cosi fan tutte,media,composer,Mozart,per,29621
+Mozart,per,notable work,Cosi fan tutte,media,29621
+teacher,concept,field of this occupation,basketball,concept,29621
+LAPD,media,headquarters location,Los Angeles,loc,117730
+veterinarian,concept,subclass of,show host,concept,117730
+Oliver Twist,media,narrative location,New York City,loc,20762
+Boston Celtics,org,league,National Basketball Association,org,20762
+Utah Jazz,org,league,National Basketball Association,org,20762
+Coral Key,loc,part of,Florida keys,loc,37144
+inmate,concept,part of,prison,concept,37144
+Pinochet,per,country of citizenship,Chile,loc,48260
+William Blake,media,occupation,accountant,concept,48260
+war,concept,subclass of,disease,concept,12656
+hoodlum,concept,subclass of,gang,concept,12656
+phone-sex enterprise,concept,subclass of,actor,concept,38867
+Mayhem rules,media,cast member,Jean Reno,per,38867
+Doug Kinney,per,field of work,Construction,concept,277270
+Bride of the Monster,media,cast member,Dolores Fuller,per,277270
+Bride of the Monster,media,cast member,Loretta King,per,277270
+Turin,loc,located in the administrative territorial entity,Sicilian,loc,25969
+clique,concept,subclass of,teen witches,concept,25969
+Rev. Sultan,per,sport,boxing,concept,44103
+Cindy Liggett,per,convicted of,first degree murder,concept,44103
+World War II,eve,participant,New Zealand,loc,11687
+Flora Poste,media,narrative location,London,loc,11687
+Institute Benjamenta,org,founded by,Johannes,per,9304
+Institute Benjamenta,org,founded by,Lisa Benjamenta,per,9304
+Dave Robicheaux,per,place of death,New Orleans,loc,9304
+John,per,league,NFL,org,73183
+VX gas,concept,location,San Francisco Bay,loc,73183
+Jack Lambert,per,place of detention,German death camp,loc,131232
+dead rising from the grave,concept,location,cemetery,concept,131232
+Bill Harding,per,occupation,TV weatherman,concept,9100
+Steel Harbor,loc,country,United States,loc,9100
+Antoine Pialat,media,performer,Gérard Depardieu,per,20759
+German Comedy,media,subclass of,Comedy,concept,20759
+Section 9,media,field of work,cybernetics,concept,46063
+Thinner,media,occupation,Lawyer,concept,46063
+Veronique Ukrinsky,per,employer,KGB,concept,365371
+Pakistani,per,country,England,loc,365371
+Wendolene,media,unmarried partner,Gromit,media,32513
+Joe Morse,per,sibling,Leo,per,32513
+stolen,concept,location,garbage,concept,40651
+Zane Ziminski,per,field of work,astrophysicist,concept,40651
+Australian blowhard,concept,conflict,WWII,eve,36915
+Insane General Jack D. Ripper,media,cast member,Slim Pickens,per,36915
+Insane General Jack D. Ripper,media,cast member,Peter Sellers,per,36915
+Count Knotkers,media,characters,Johann lusting,media,40507
+Vermont is for Lovers,media,publication date,1992,date,40507
+Vermont is for Lovers,media,cast member,George Thrush,per,40507
+Vermont is for Lovers,media,cast member,Marya Cohn,per,40507
+Vermont is for Lovers,media,filming location,"Tunbridge, Vermont",loc,40507
+1937,time,point in time,1937,date,9802
+gold,concept,location,Bear Mountain,loc,9802
+invasion of India,eve,part of,revolution,eve,25697
+Broadway,loc,country,US,loc,25697
+Hollywood,loc,country,US,loc,25697
+Ouyang Feng,media,genre,jianghu,concept,21588
+village,concept,country,Iran,loc,21588
+Civil Rights Fountain Memorial,loc,part of,Vietnam Memorial Wall,loc,664
+Battle of Stalingrad,eve,participant,Platoon,concept,664
+Bengalla,media,instance of,superhero,concept,35645
+Erin Grant,media,characters,Erin,media,35645
+Thin Lizzy,org,inception,1977,date,110465
+Victor,media,occupation,cook,concept,110465
+Jack Powell,media,instance of,affliction,concept,255546
+Scum,media,author,Valerie Solanas,per,255546
+the novel,media,author,Truman Capote,per,40751
+American Dream,time,characters,Alonso and his blind mother,media,40751
+music moves,concept,subclass of,career,concept,275096
+Cameroon,loc,language used,modern guise,concept,275096
+Dakar,loc,country,Senegal,loc,85778
+Wend Kuuni,media,instance of,peddler,concept,85778
+Toby Dammit,media,after a work by,Poe,per,11101
+Gena,media,instance of,average woman,concept,11101
+Chris Cooper,per,spouse,Patricia Clarkson,per,9826
+Patricia Clarkson,per,spouse,Chris Cooper,per,9826
+drug scene,concept,location,Edinburgh,loc,9826
+fate,concept,subclass of,paths,concept,9879
+coordinated counterattack,concept,participant,United States,loc,9879
+Lucy Harmon,media,country of origin,American,loc,63564
+Bobby Rayburn,per,member of sports team,San Francisco Giants,org,63564
+Frollo,misc,significant event,Festival of Fools,media,22621
+Chip,media,characters,Steven,media,22621
+Ishmael,per,ethnic group,Amish,concept,7095
+Marshall John Kruger,per,country of citizenship,U.S.,loc,7095
+The Gate of Heavenly Peace,media,publication date,1989,date,26890
+The Gate of Heavenly Peace,media,publication date,1989,date,26890
+Dr. Sherman Klump,media,performer,Eddie Murphy,per,26890
+Sor Juana Inés de la Cruz,per,occupation,nun,concept,46732
+Marie-Therese Von Debretsy,per,date of death,1925,date,46732
+Shot in B&amp;W,media,director,Gyula Gazdag,per,124633
+Jacques Prevel,per,unmarried partner,Antonin Artaud,per,124633
+Antonin Artaud,per,unmarried partner,Jacques Prevel,per,124633
+Manila,loc,country,Philippines,loc,202425
+Mercedes,per,occupation,actress,concept,202425
+Mark,media,spouse,David,media,9327
+La vieille qui marchait dans la mer,media,publication date,1991,date,9327
+La vieille qui marchait dans la mer,media,director,Laurent Heynemann,per,9327
+La vieille qui marchait dans la mer,media,screenwriter,Dominique Roulet,per,9327
+La vieille qui marchait dans la mer,media,award received,César Award for Best Actress,eve,9327
+New Jersey Tunnel,loc,participant,Kit Latura,per,123763
+Frank Bannister,per,occupation,architect,concept,123763
+Sam Deeds,per,occupation,Sheriff,concept,81949
+spy,concept,subclass of,speculation,concept,81949
+telekinesis,concept,subclass of,super-intelligence,concept,42005
+"Bill ""The Ugly Guy""",media,sibling,Frank,media,42005
+Mickey,media,sibling,Francis,media,124306
+Francis,media,sibling,Mickey,media,124306
+KKK,org,subclass of,black man,concept,124306
+coin,concept,used by,junk shop,concept,183955
+Three stories of love and coincidence,concept,main subject,coincidence,concept,183955
+Jake Barnes,per,occupation,airline pilot,concept,44535
+Dodge,media,occupation,cyberhacker,concept,44535
+Shaquille O'Neal,per,occupation,rapping genie,concept,44495
+Faustian pact,concept,instance of,mysterious,concept,44495
+Jack Corcoran,media,occupation,Motivational Speaker,per,78285
+war for ratings,media,genre,talk show,concept,78285
+politically torn,concept,location,Eastern Europe,loc,11228
+Carol Brady,per,spouse,Roy Martin,per,11228
+Roy Martin,per,spouse,Carol Brady,per,11228
+Maurizio Nichetti,per,notable work,Stefano,media,10779
+Stefano,media,creator,Maurizio Nichetti,per,10779
+roguish,concept,subclass of,mining,concept,10779
+Hedd Wyn',media,publication date,1992,date,26748
+Hedd Wyn',media,genre,biopic,concept,26748
+Hedd Wyn',media,original language of film or TV show,Welsh-language,concept,26748
+Haydée,per,movement,bohemian,concept,26748
+No overview found,unk,is a list of,overview,concept,38223
+Christoph,media,author,Konstantin Articus,per,38223
+Shakespeare,per,country of citizenship,Spain,loc,9294
+Geppetto,media,characters,Pinocchio,media,9294
+cockroach,concept,subclass of,singing,concept,49963
+curvier model,concept,subclass of,curve,concept,49963
+gay rights,concept,facet of,homosexual,concept,11363
+kidnapped,concept,participant,police,concept,11363
+Richard Clark,per,employer,Marion Barry High School,org,12632
+Mercedes,media,occupation,homeboy,concept,12632
+beating up,concept,subclass of,sexually harassed,concept,9098
+green alternative energy,concept,subclass of,treason,concept,9098
+Matilda,media,part of,grouchy couple,concept,282919
+Emma Woodhouse,per,unmarried partner,Mr. Knightly,per,282919
+cult comic,media,author,James O'Barr,per,124614
+Grover Beindorf,media,sibling,Stacy,media,124614
+Stacy,media,sibling,Grover Beindorf,media,124614
+grafting,concept,subclass of,skin tissue,concept,18975
+Rafe Guttman,media,unmarried partner,Katherine,media,18975
+Katherine,media,unmarried partner,Rafe Guttman,media,18975
+This film,media,narrative location,Brooklyn,loc,11962
+This Chinese melodrama,concept,genre,melodrama,concept,11962
+commit,concept,part of,relationship,concept,2925
+Benny,media,spouse,Tanya,media,2925
+Tanya,media,spouse,Benny,media,2925
+Benny,media,spouse,Tanya,media,2925
+Benny,media,spouse,Tanya,media,2925
+Tanya,media,spouse,Benny,media,2925
+Tanya,media,spouse,Benny,media,2925
+Tanya,media,spouse,Benny,media,2925
+Percy,media,unmarried partner,Hannah,media,28628
+Los Angeles,loc,instance of,penal colony,concept,28628
+cyclo,concept,subclass of,bicycle cab,concept,3595
+Jean-Michel Basquiat,per,ethnic group,African-American,concept,3595
+US Open,eve,sport,golf,concept,9308
+Billy Cross,per,genre,jazz,concept,9308
+Narayama,loc,instance of,mountain,concept,92381
+Camille,per,child,Vincent,per,92381
+Civil War,eve,participant,Taiwan,loc,18555
+Vito Corleone,media,child,Michael,media,18555
+Der Bewegte Mann,media,genre,comedy,concept,12123
+Hong Kong,loc,country,Chinese,loc,12123
+pregnant teen,concept,part of,foster homes,concept,10830
+ex-colleague,concept,subclass of,widow,concept,10830
+Bobby,media,sibling,Alan,media,3573
+Bobby,media,sibling,Lex,media,3573
+Alan,media,sibling,Bobby,media,3573
+Alan,media,sibling,Lex,media,3573
+Lex,media,sibling,Bobby,media,3573
+Lex,media,sibling,Alan,media,3573
+Corky,media,unmarried partner,Violet,media,3573
+Violet,media,unmarried partner,Corky,media,3573
+chase movie,concept,subclass of,comedic,concept,10546
+Carl Fitzgerald,media,unmarried partner,Sophie,media,10546
+Robert Altman's story,concept,narrative location,Kansas City,loc,145925
+fishing boat,concept,used by,fishing,concept,145925
+Cupid,media,genre,romantic comedy,concept,100914
+Hsiao-ang,media,spouse,Ah-jung,media,100914
+Lily Brest,media,unmarried partner,Raoul,media,238
+Carl Panzram,per,place of detention,Leavenworth Prison,org,238
+drug lord,concept,subclass of,street fighter,concept,159
+Jessica Yang,media,country of citizenship,Hong Kong,loc,159
+Patti,media,sibling,Angela,media,11134
+Angela,media,sibling,Patti,media,11134
+Paris,loc,country,France,loc,11134
+Natural History Museum,loc,located in the administrative territorial entity,Chicago,loc,88224
+DNA,concept,used by,scientist,concept,88224
+Davenport,per,child,Luke Davenport,per,132641
+survival,concept,opposite of,civilization,concept,132641
+crack cocaine,concept,instance of,drug,concept,42758
+Bogus,misc,instance of,magician,concept,42758
+Rock Keats,media,employer,LAPD,org,9303
+Franco,per,movement,fascism,concept,9303
+Hypsilophodon,concept,parent taxon,Hyp,concept,23945
+Nodosaurus,concept,parent taxon,Nod,concept,23945
+Muttaburrasaurus,concept,parent taxon,Mutt,concept,23945
+Wilbert,per,occupation,architect,concept,23945
+terrorized the town of Haddonfield,concept,located in the administrative territorial entity,Illinois,loc,37820
+gender confusion,concept,author,Shakespeare,per,37820
+WWII,eve,participant,Nazi,concept,22479
+Fritz Lobheimer,per,unmarried partner,Baroness Eggerdorff,per,22479
+Baroness Eggerdorff,per,unmarried partner,Fritz Lobheimer,per,22479
+Poland,loc,capital,Venice,loc,9054
+Algerian war,eve,participant,France,loc,9054
+Spain in the 1930s,loc,point in time,1930,date,241058
+Tracy Lord,per,spouse,George Kittredge,per,241058
+1927 Hollywood,media,publication date,1927,date,11985
+Jerry Mulligan,per,country of citizenship,American,loc,11985
+Greenwich Village,loc,located in the administrative territorial entity,Paris,loc,10232
+Holly Golightly,media,unmarried partner,Paul Varjak,media,10232
+Paul Varjak,media,unmarried partner,Holly Golightly,media,10232
+acrophobia,concept,subclass of,obsessed,concept,10987
+Lisa Freemont,per,unmarried partner,Stella,per,10987
+Stella,per,unmarried partner,Lisa Freemont,per,10987
+Ellie Andrews,media,spouse,King Westley,media,44705
+King Westley,media,spouse,Ellie Andrews,media,44705
+Paula Alquist,per,unmarried partner,Gregory Anton,per,44705
+Gregory Anton,per,unmarried partner,Paula Alquist,per,44705
+Guy Holden,media,spouse,Mimi Glossop,media,20318
+Mimi Glossop,media,spouse,Guy Holden,media,20318
+Roger Thornhill,per,occupation,Advertising man,concept,20318
+Bud Baxter,per,occupation,clerk,concept,43596
+suitor,concept,instance of,identities,concept,43596
+Tex,media,sibling,Scobie,media,79782
+Tex,media,sibling,Gideon,media,79782
+Scobie,media,sibling,Tex,media,79782
+Scobie,media,sibling,Gideon,media,79782
+Gideon,media,sibling,Tex,media,79782
+Gideon,media,sibling,Scobie,media,79782
+Casablanca,loc,country,Morocco,loc,79782
+private detective,concept,subclass of,case,concept,26933
+snobbish,concept,subclass of,phonetics,concept,26933
+Linus and David Larrabee,concept,instance of,family,concept,27854
+Joe Bradley,per,occupation,reporter,concept,27854
+Shirley Temple,media,conflict,World War I,eve,981
+1904 St Louis World's Fair,eve,point in time,1904,date,981
+Young Dorothy,media,enemy of,Wicked Witch of the West,media,872
+Reconstruction,time,has cause,Civil War,eve,872
+Benjy Stone,per,occupation,actor,concept,2769
+A hack screenwriter,concept,subclass of,screenwriter,concept,2769
+Charles Foster Kane,per,occupation,Newspaper magnate,concept,13320
+HAL 9000,media,instance of,super computer,concept,13320
+Gypsy's,media,cast member,Marlene Dietrich,per,164
+Eve Harrington,media,unmarried partner,Margo Channing,per,164
+Wealthy Mary Haines,media,spouse,Crystal Allen,media,426
+Crystal Allen,media,spouse,Wealthy Mary Haines,media,426
+first wife,concept,subclass of,bride,concept,426
+Nazi Germany,concept,political ideology,fascism,concept,567
+Hitchcock film,media,narrative location,Rio de Janeiro,loc,567
+Anthony Edwardes,per,instance of,impostor,concept,3078
+Nickie Ferrante,per,unmarried partner,Terry McKay,per,3078
+Hitchcock,per,field of work,burglar,concept,13528
+Stanley Banks,per,child,Kay,per,13528
+musical,concept,location,Broadway,loc,15
+Paris,loc,country,Russia,loc,15
+Lovestruck,media,characters,Adriane,media,62
+Gigi,media,performer,Leslie Caron,per,62
+Mabel Claremont,media,performer,Angela Lansbury,per,121357
+Robin Hood,media,performer,Errol Flynn,per,121357
+Zorro,media,enemy of,useless fop,media,705
+murder,concept,participant,police detective,concept,705
+Gull Cottage,loc,located in the administrative territorial entity,British seaside,loc,22490
+Shangri-la,loc,mountain range,Himalayas,loc,22490
+Jerry Travers,media,occupation,Showman,concept,223
+Nazi occupation of Poland,eve,location,Polish,loc,223
+butler,concept,subclass of,heiress,concept,25670
+Sprawling epic,concept,narrative location,Texas,loc,25670
+Adam,per,child,Aron,per,303
+Nick Charles,media,spouse,Nora,media,303
+Nora,media,spouse,Nick Charles,media,303
+Hildy,per,spouse,Walter Burns,per,4174
+Walter Burns,per,spouse,Hildy,per,4174
+book,media,author,Jules Verne,per,4174
+Jules Verne,per,notable work,book,media,4174
+George Bailey,per,place of death,Bedford Falls,loc,8356
+Jim Taylor,per,work location,Washington,loc,8356
+David Huxley,media,unmarried partner,Susan Vance,media,381
+Penny Serenade,media,cast member,Cary Grant,per,381
+Penny Serenade,media,cast member,Irene Dunne,per,381
+Hester Prynne,media,spouse,Arthur Dimmesdale,media,20758
+Arthur Dimmesdale,media,spouse,Hester Prynne,media,20758
+murder,concept,participant,killer,concept,20758
+Philip Carey,media,unmarried partner,Mildred Rogers,media,29376
+Mildred Rogers,media,unmarried partner,Philip Carey,media,29376
+Eddie Kagel,media,performer,Harry Redmond Jr,per,29376
+earl,concept,subclass of,earl,concept,1859
+murder,concept,has cause,drunk,concept,1859
+stooge,concept,part of,medicine show,concept,18299
+Quirt Evans,concept,child,Penelope,concept,18299
+Richard Hannay,per,place of death,London,loc,17281
+1943 invasion of Italy,eve,point in time,1943,date,17281
+Doc Holliday,media,narrative location,"Lincoln, New Mexico",loc,900
+Night of the Living Dead,media,genre,zombie film,concept,900
+World War,eve,location,Africa,loc,43795
+Mombasa,loc,country,Kenya,loc,43795
+Big Daddy,per,cause of death,cancer,concept,85638
+Marion,media,sibling,Helen,media,85638
+Helen,media,sibling,Marion,media,85638
+Ann Mitchell,per,occupation,reporter,concept,50001
+Pepe Le Moko,per,country of citizenship,France,loc,50001
+Pepe Le Moko,per,residence,Casbah of Algiers,loc,50001
+James Cagney,per,genre,song-and-dance,concept,43905
+Catherine Barkley,media,performer,Helen Hayes,per,43905
+Catherine Barkley,media,performer,Gary Cooper,per,43905
+Frederic Henry,media,performer,Gary Cooper,per,43905
+Best Cinematography,eve,instance of,Academy Awards,concept,43905
+"Best Sound, Recording",media,instance of,Academy Awards,concept,43905
+murdered,eve,location,Hollywood Bowl,loc,22688
+1975 cease fire,concept,point in time,1975,date,22688
+Inspector Ng,media,performer,Michelle Yeoh,per,23114
+Inspector Morris,media,performer,Cynthia Rothrock,per,23114
+Vusi Madlazi,media,sibling,Ernest,media,23114
+Madge Owens,media,unmarried partner,Alan Benson,media,26378
+Alan Benson,media,unmarried partner,Madge Owens,media,26378
+Harry and Flint,org,instance of,gay man,concept,26378
+Steve Miller,per,notable work,Journey,media,40206
+Journey,media,performer,Steve Miller,per,40206
+East Harlem,loc,instrument,violin,concept,40206
+Amy,media,country of citizenship,Canada,loc,22356
+ecstasy,concept,facet of,sex,concept,22356
+Denise Waverly,per,spouse,Edna Buxton,per,260
+Edna Buxton,per,spouse,Denise Waverly,per,260
+Schlafes Bruder,media,screenwriter,Robert Schneider,per,260
+heck,concept,subclass of,accordian,concept,43488
+Irish Free State,org,inception,1920,date,43488
+prenuptial agreement,concept,participant,husband,concept,22613
+Richard Feynman,per,award received,Nobel Prize,media,22613
+Louis Prima,per,part of,Primo &amp; Secondo,media,10331
+John Smith,media,significant event,Prohibition,concept,10331
+drifter,concept,subclass of,drifter,concept,488
+climactic robbery,concept,subclass of,robbery,concept,488
+San Fernando Valley,loc,located in the administrative territorial entity,LA,loc,22733
+The Blue Blood Killer,media,narrative location,Miami,loc,22733
+No overview found,unk,is a list of,overview,concept,58985
+rice,concept,instance of,strains,concept,58985
+Guy Luthan,media,performer,Hugh Grant,per,890
+Jack Cole,per,occupation,detective,concept,890
+Eden Hall Academy,org,occupant,Ducks,media,10861
+Sam Cayhall,per,place of detention,Mississippi prison,loc,10861
+gold nugget,concept,used by,roving bachelor,concept,1770
+Alamo,loc,located in the administrative territorial entity,Texas,loc,1770
+Jason,media,part of,Tia and Tony,media,44465
+Jason,media,part of,Tia and Tony,media,44465
+Herbie,misc,follows,Volkswagen Beetle,misc,44465
+Volkswagen Beetle,misc,brand,Volkswagen,org,2033
+Young Travis Coates,concept,part of,Travis Coates,concept,2033
+Hayley Mills,per,notable work,twins,concept,18203
+embittered town,concept,subclass of,young girl,concept,18203
+Remake of the popular Disney classic,media,country of origin,America,loc,9333
+sheepdog,concept,instance of,spell,concept,9333
+Johann Wyss,per,notable work,Mother and Father Robinson,media,47260
+Mother and Father Robinson,media,author,Johann Wyss,per,47260
+cat,concept,use,foul play,concept,47260
+Nautilus,misc,owned by,Captain Nemo,media,9400
+Jamaican Bobsled Team,media,country,Jamaica,loc,9400
+California Angels,org,sport,baseball,concept,9401
+Fairy Godmother,misc,unmarried partner,Cinderella,media,9401
+flood,concept,has cause,wind,concept,12241
+Mexico,loc,continent,South America,loc,12241
+Wart,media,enemy of,Merlin,media,25739
+Jeremiah Kincaid,media,characters,Danny,misc,25739
+Maid Marian,media,instance of,comely,concept,161806
+Mary Poppins,media,instance of,Super-nanny,concept,161806
+Dumbo,misc,instance of,elephant,concept,11306
+Nora,media,characters,Pete,media,11306
+evacuated from London,concept,part of,World War II,eve,9625
+Queen of Hearts,media,instance of,madcap,concept,9625
+Tod,concept,instance of,fox,concept,24795
+Little Red Riding Hood,media,characters,Vanessa Lutz,media,24795
+Film adaptation of a classic Rodgers and Hammerstein musical based on a nun who becomes a governess,concept,based on,Rodgers and Hammerstein musical based on a nun who becomes a governess,concept,11224
+John McClane,per,employer,NYPD,loc,11224
+genius,concept,part of,computer science,concept,81310
+Monica,per,child,Mildred,per,81310
+artificial reality,concept,subclass of,new world,concept,15947
+Chief Inspector Heat,per,employer,London police,org,15947
